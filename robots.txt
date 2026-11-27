@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /arthro-protypo
+Disallow: /en/article-template
+Sitemap: https://stlawoffice.gr/sitemap.xml
